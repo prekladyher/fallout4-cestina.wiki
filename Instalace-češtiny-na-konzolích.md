@@ -1,0 +1,28 @@
+Čeština je na konzole dostupná skrze *Bethesda.net* jako standardní herní modifikace. Na konzolích není lokalizováno uživatelské rozhraní a kvůli chybějící podpoře českých znaků jsou některé texty jsou bez diakritiky.
+
+## Krok 1 - přihlášení na Bethesda.net
+
+Zapněte hru a v hlavní nabídce zvolte položku *MODS*.
+
+*TODO OBR*
+
+Pokud nemáte účet, hra vás vyzve k jeho založení. V opačném případě vás hra přihlásí a zobrazí seznam dostupných modifikací.
+
+## Krok 2 - vyhledání a nainstalování češtiny
+
+V seznamu modifikací hledejte modifikaci s názvem *Cestina pro Fallout 4* (bez diakritiky).
+
+**TODO OBR**
+
+Otevřete nalezenou modifikaci a nainstalujte volbou *Download*.
+
+**TODO OBR**
+
+## Krok 3 - restart hry
+
+Po stažení modifikace a návratu do hlavní nabídky vás hra vyzve k restartu.
+
+
+Po potvrzení hra přenačte datové soubory a texty ve hře byste měli mít česky.
+
+**TODO OBR**
