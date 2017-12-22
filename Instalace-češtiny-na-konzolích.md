@@ -1,4 +1,4 @@
-Čeština je na konzole dostupná skrze *Bethesda.net* jako standardní herní modifikace. Na konzolích není lokalizováno uživatelské rozhraní a kvůli chybějící podpoře českých znaků jsou některé texty jsou bez diakritiky.
+Čeština je na konzole dostupná skrze *Bethesda.net* jako standardní herní modifikace. Na konzolích není lokalizováno uživatelské rozhraní a kvůli chybějící podpoře českých znaků jsou některé texty bez diakritiky.
 
 ## Krok 1 - přihlášení na Bethesda.net
 
