@@ -4,7 +4,7 @@
 
 Zapněte hru a v hlavní nabídce zvolte položku *MODS*.
 
-*TODO OBR*
+[[images/bnet-install-start.jpg]]
 
 Pokud nemáte účet, hra vás vyzve k jeho založení. V opačném případě vás hra přihlásí a zobrazí seznam dostupných modifikací.
 
@@ -12,17 +12,18 @@ Pokud nemáte účet, hra vás vyzve k jeho založení. V opačném případě v
 
 V seznamu modifikací hledejte modifikaci s názvem *Cestina pro Fallout 4* (bez diakritiky).
 
-**TODO OBR**
+[[images/bnet-install-search.jpg]]
 
 Otevřete nalezenou modifikaci a nainstalujte volbou *Download*.
 
-**TODO OBR**
+[[images/bnet-install-download.jpg]]
 
 ## Krok 3 - restart hry
 
 Po stažení modifikace a návratu do hlavní nabídky vás hra vyzve k restartu.
 
+[[images/bnet-install-restart.jpg]]
 
 Po potvrzení hra přenačte datové soubory a texty ve hře byste měli mít česky.
 
-**TODO OBR**
+[[images/bnet-install-finish.jpg]]
