@@ -13,10 +13,12 @@ Následující chyby prosím nehlaste jako chyby překladu:
 * **Nepřeložené statistiky v Pip-Boyovi**
     * Statistiky *Levels Survived* a *Days Survived* nelze přeložit.
       Jde o chybu ve hře.
+* **Nepřeložené rozhraní energozbroje**
+    * Popisky v rozhraní energozbroje (kompas, zdraví, energie, ...) jsou textury a nejdou přeložit. #187
 * **Nepřeložené perky při hraní s DLC**
     * Hrajete-li s DLC, budete mít některé perky nepřeložené.
 * **Chybné časování titulků**
-    * V úvodním questu *Když volá svoboda* se při rozhovoru se Sturgesem v jeden moment přestávají zobrazovat titulky.
+    * V úvodním questu *Když volá svoboda* se při rozhovoru se Sturgesem v jeden moment přestávají zobrazovat titulky. #188
 * **Chybějící titulky pro rádio**
     * Rádio, které si můžete ve hře pusitit, sice má přeložené titulky, ale hra je nezobrazuje.
 * **Chybějící titulky v úvodním videu**
