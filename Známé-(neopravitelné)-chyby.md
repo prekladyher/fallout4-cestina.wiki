@@ -19,3 +19,5 @@ Následující chyby prosím nehlaste jako chyby překladu:
     * V úvodním questu *Když volá svoboda* se při rozhovoru se Sturgesem v jeden moment přestávají zobrazovat titulky.
 * **Chybějící titulky pro rádio**
     * Rádio, které si můžete ve hře pusitit, sice má přeložené titulky, ale hra je nezobrazuje.
+* **Chybějící titulky v úvodním videu**
+    * Úvodní video ve hře bohužel žádné titulky nemá, ale podívat se na něj [můžete na YouTube](https://www.youtube.com/watch?v=G6r8yMo4TQQ) (pro zobrazení titulků je potřeba stisknout tlačítko CC).
