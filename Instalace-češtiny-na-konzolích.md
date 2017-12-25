@@ -27,3 +27,5 @@ Po stažení modifikace a návratu do hlavní nabídky vás hra vyzve k restartu
 Po potvrzení hra přenačte datové soubory a texty ve hře byste měli mít česky.
 
 [[images/bnet-install-finish.jpg]]
+
+**Pozor**, u Xboxu nebude čeština fungovat bez vymazání mezipaměti konzole. Toho dosáhnete vypnutím konzole a vytažením z elektřiny alespoň na 2 minuty.
