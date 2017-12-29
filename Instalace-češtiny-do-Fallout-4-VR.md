@@ -1,6 +1,6 @@
 Čeština distribuovaná v rámci ZIP balíčku je kompatibilní s VR verzí Fallout 4. 
 
-U VR nejsou přeložené některé prvky uživatelského rozhraní (např. nastavení VR) a texty herní nápovědy.
+U VR nejsou přeložené některé prvky uživatelského rozhraní (např. nabídka pro nastavení VR) a texty herní nápovědy.
 
 Postup pro instalaci je víceméně totožný:
 
