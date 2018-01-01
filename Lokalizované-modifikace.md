@@ -1,6 +1,6 @@
 ## Pravidla pro autory lokalizací
 
-Budete-li vytvářet lokalizaci na základě překladu, prosíme vždy u modifikace uveďte odkaz na [náš rozcestník](https://prekladyher.github.io/fallout4-cestina/) a číslo verze češtiny, ze které modifikace vychází:
+Budete-li vytvářet lokalizaci na základě našeho překladu, prosíme vždy u modifikace uveďte odkaz na [náš rozcestník](https://prekladyher.github.io/fallout4-cestina/) a číslo verze češtiny, ze které modifikace vychází:
 
 > Založeno na překladu https://prekladyher.github.io/fallout4-cestina/ verze 0.9.2.
 
