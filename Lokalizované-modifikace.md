@@ -12,13 +12,13 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 
 | Platforma | Modifikace | Autor lokalizace |
 |---|---|---|
-| PC | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/28720) | [Čert](https://www.nexusmods.com/users/1422772) | |
+| PC | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/28720) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) | |
 
 U následujících modifikací máme nahlášenou jejich brzkou lokalizaci:
 
 | Platforma | Modifikace | Autor lokalizace |
 |---|---|---|
 | PC | Armor and Weapons Keyword Community Resource (AWKCR) | [Čert](https://www.nexusmods.com/users/1422772) |
-| PC | Armorsmith Extended | [Čert](https://www.nexusmods.com/users/1422772) |
-| PC | DEF_UI | [Čert](https://www.nexusmods.com/users/1422772) |
-| PC | Valdacil's Item Sorting | [Čert](https://www.nexusmods.com/users/1422772) |
+| PC | Armorsmith Extended | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
+| PC | DEF_UI | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
+| PC | Valdacil's Item Sorting | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
