@@ -14,7 +14,7 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 
 | Platforma | Modifikace | Autor lokalizace |
 |---|---|---|
-| PC | [Czech HUD Power Armor](https://rd.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://rd.nexusmods.com/fallout4/users/2318479) |
+| PC | [Czech HUD Power Armor](https://www.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [DEF_UI](https://www.nexusmods.com/fallout4/mods/28857/) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [keyNuker](https://www.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [NewDialog](https://www.nexusmods.com/fallout4/mods/28787) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
