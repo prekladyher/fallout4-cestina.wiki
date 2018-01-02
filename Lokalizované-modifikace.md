@@ -4,8 +4,6 @@ Budete-li vytvářet lokalizaci na základě našeho překladu, prosíme vždy u
 
 > Založeno na překladu https://prekladyher.github.io/fallout4-cestina/ verze 0.9.2.
 
-> Based on translation https://prekladyher.github.io/fallout4-cestina/ version 0.9.2.
-
 Pro diskuzi o modifikacích máme na Discordu vyhrazenou [speciální místnost](https://discord.gg/wERGsp8).
 
 ## Seznam lokalizovaných modifikací
