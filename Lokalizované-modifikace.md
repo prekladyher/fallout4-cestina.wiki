@@ -12,6 +12,8 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 
 | Platforma | Modifikace | Autor lokalizace |
 |---|---|---|
+| PC | [Armor and Weapons Keyword Community Resource (AWKCR)](https://www.nexusmods.com/fallout4/mods/28862) | [Čert](https://www.nexusmods.com/users/1422772) |
+| PC | [Armorsmith Extended](https://www.nexusmods.com/fallout4/mods/28883) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [Czech HUD Power Armor](https://www.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [DEF_UI](https://www.nexusmods.com/fallout4/mods/28857/) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [keyNuker](https://www.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
@@ -22,6 +24,4 @@ U následujících modifikací máme nahlášenou jejich brzkou lokalizaci:
 
 | Platforma | Modifikace | Autor lokalizace |
 |---|---|---|
-| PC | Armor and Weapons Keyword Community Resource (AWKCR) | [Čert](https://www.nexusmods.com/users/1422772) |
-| PC | Armorsmith Extended | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | Valdacil's Item Sorting | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
