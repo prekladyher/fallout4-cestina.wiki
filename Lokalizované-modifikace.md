@@ -17,7 +17,7 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 | PC | [Czech HUD Power Armor](https://www.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [DEF_UI](https://www.nexusmods.com/fallout4/mods/28857/) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [HD-Textury (Vault)](https://www.nexusmods.com/fallout4/mods/28905) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
-| PC | [keyNuker](https://www.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
+| PC | [keyNuker](https://rd.nexusmods.com/fallout4/mods/5108) (Překlad naleznete v záložce _Files_ jako „keyNuker_Czech“) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [NewDialog](https://www.nexusmods.com/fallout4/mods/28787) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [Portable Terminal Localizer](https://www.nexusmods.com/fallout4/mods/28958) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/28720) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
