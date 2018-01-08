@@ -2,7 +2,7 @@
 
 Budete-li vytvářet lokalizaci na základě našeho překladu, prosíme vždy u modifikace uveďte odkaz na [náš rozcestník](https://prekladyher.github.io/fallout4-cestina/) a číslo verze češtiny, ze které modifikace vychází:
 
-> Založeno na překladu https://prekladyher.github.io/fallout4-cestina/ verze 0.9.2.
+> Založeno na překladu https://prekladyher.github.io/fallout4-cestina/ verze 0.9.3.
 
 Pro diskuzi o modifikacích máme na Discordu vyhrazenou [speciální místnost](https://discord.gg/wERGsp8).
 
@@ -16,6 +16,7 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 | PC | [Armorsmith Extended](https://www.nexusmods.com/fallout4/mods/28883) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [Czech HUD Power Armor](https://www.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [DEF_UI](https://www.nexusmods.com/fallout4/mods/28857/) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
+| PC | [Everyone's Best Friend](https://www.nexusmods.com/fallout4/mods/29000) | [Martin005](https://www.nexusmods.com/fallout4/users/39322725) |
 | PC | [HD-Textury (Vault)](https://www.nexusmods.com/fallout4/mods/28905) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [keyNuker](https://rd.nexusmods.com/fallout4/mods/5108) (Překlad naleznete v záložce _Files_ jako „keyNuker_Czech“) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [NewDialog](https://www.nexusmods.com/fallout4/mods/28787) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
@@ -27,3 +28,4 @@ U následujících modifikací máme nahlášenou jejich brzkou lokalizaci:
 | Platforma | Modifikace | Autor lokalizace |
 |---|---|---|
 | PC | Valdacil's Item Sorting | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
+| PC | Wearable Backpacks and Pouches | [Martin005](https://www.nexusmods.com/fallout4/users/39322725) |
