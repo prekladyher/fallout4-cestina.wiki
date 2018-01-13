@@ -21,6 +21,7 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 | PC | [keyNuker](https://www.nexusmods.com/fallout4/mods/5108) (Překlad naleznete v záložce _Files_ jako „keyNuker_Czech“) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [NewDialog](https://www.nexusmods.com/fallout4/mods/28787) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [Portable Terminal Localizer](https://www.nexusmods.com/fallout4/mods/28958) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
+| PC | [True Storms - Wasteland Edition](https://www.nexusmods.com/fallout4/mods/29099) | [Hruzisak](https://www.nexusmods.com/fallout4/users/3595789) |
 | PC | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/28720) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 
 U následujících modifikací máme nahlášenou jejich brzkou lokalizaci:
