@@ -28,4 +28,4 @@ Po potvrzení hra přenačte datové soubory a texty ve hře byste měli mít č
 
 [[images/bnet-install-finish.jpg]]
 
-**Pozor**, u Xboxu nebude čeština fungovat bez vymazání mezipaměti konzole. Toho dosáhnete vypnutím konzole a vytažením z elektřiny alespoň na 2 minuty.
+**Pozor**, u Xboxu nebude napoprvé čeština fungovat bez vymazání mezipaměti konzole. Toho dosáhnete vypnutím konzole a vytažením z elektřiny alespoň na 2 minuty.
