@@ -18,6 +18,8 @@ Otevřete nalezenou modifikaci a nainstalujte volbou *Download*.
 
 [[images/bnet-install-download.jpg]]
 
+Na PS4 jsou překlady DLC jako oddělené modifikace *Cestina pro NAZEV DLC* (viz přehled na [našem profilu](https://prekladyher.eu/preklady/fallout-4.79/)).
+
 ## Krok 3 - restart hry
 
 Po stažení modifikace a návratu do hlavní nabídky vás hra vyzve k restartu.
