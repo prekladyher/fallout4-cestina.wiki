@@ -2,7 +2,7 @@
 
 Budete-li vytvářet lokalizaci na základě našeho překladu, prosíme vždy u modifikace uveďte odkaz na [náš rozcestník](https://prekladyher.github.io/fallout4-cestina/) a číslo verze češtiny, ze které modifikace vychází:
 
-> Založeno na překladu https://prekladyher.github.io/fallout4-cestina/ verze 0.9.3.
+> Založeno na překladu https://prekladyher.github.io/fallout4-cestina/ verze 0.9.4.
 
 Pro diskuzi o modifikacích máme na Discordu vyhrazenou [speciální místnost](https://discord.gg/wERGsp8).
 
@@ -25,11 +25,11 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 | PC | [Portable Terminal Localizer](https://www.nexusmods.com/fallout4/mods/28958) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [True Storms - Wasteland Edition](https://www.nexusmods.com/fallout4/mods/29099) | [Hruzisak](https://www.nexusmods.com/fallout4/users/3595789) |
 | PC | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/28720) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
+| PC | [Valdacil's Item Sorting](https://www.nexusmods.com/fallout4/mods/29098) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [Visible Companion Affinity](https://www.nexusmods.com/fallout4/mods/29112) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 
 U následujících modifikací máme nahlášenou jejich brzkou lokalizaci:
 
 | Platforma | Modifikace | Autor lokalizace |
 |---|---|---|
-| PC | Valdacil's Item Sorting | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | Wearable Backpacks and Pouches | [Martin005](https://www.nexusmods.com/fallout4/users/39322725) |
