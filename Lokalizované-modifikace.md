@@ -23,6 +23,7 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 | PC | [Nuclear Weather](https://www.nexusmods.com/fallout4/mods/29424/) | [Hruzisak](https://www.nexusmods.com/fallout4/users/3595789) |
 | PC | [Nuclear Weather and True Storms 1.4 Patch](https://www.nexusmods.com/fallout4/mods/29425/) | [Hruzisak](https://www.nexusmods.com/fallout4/users/3595789) |
 | PC | [Portable Terminal Localizer](https://www.nexusmods.com/fallout4/mods/28958) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
+| PC | [OCDecorator - Static Loot](https://www.nexusmods.com/fallout4/mods/29517) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [True Storms - Wasteland Edition](https://www.nexusmods.com/fallout4/mods/29099) | [Hruzisak](https://www.nexusmods.com/fallout4/users/3595789) |
 | PC | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/28720) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [Valdacil's Item Sorting](https://www.nexusmods.com/fallout4/mods/29098) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
