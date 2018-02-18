@@ -19,6 +19,7 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 | PC | [Everyone's Best Friend](https://www.nexusmods.com/fallout4/mods/29000) | [Martin005](https://www.nexusmods.com/fallout4/users/39322725) |
 | PC | [HD-Textury (Vault)](https://www.nexusmods.com/fallout4/mods/28905) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [keyNuker](https://www.nexusmods.com/fallout4/mods/5108) (Překlad naleznete v záložce _Files_ jako „keyNuker_Czech“) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
+| PC | [NAC - Natural and Atmospheric Commonwealth](https://www.nexusmods.com/fallout4/mods/29930) | [RealiseWay](https://www.nexusmods.com/fallout4/users/19121599) |
 | PC | [NewDialog](https://www.nexusmods.com/fallout4/mods/28787) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [Nuclear Weather](https://www.nexusmods.com/fallout4/mods/29424/) | [Hruzisak](https://www.nexusmods.com/fallout4/users/3595789) |
 | PC | [Nuclear Weather and True Storms 1.4 Patch](https://www.nexusmods.com/fallout4/mods/29425/) | [Hruzisak](https://www.nexusmods.com/fallout4/users/3595789) |
