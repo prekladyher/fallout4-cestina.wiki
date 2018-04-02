@@ -2,7 +2,7 @@ Fallout obsahuje celkem 12 herních videí, ke kterým postupně připravujeme t
 
 ## Videa na YouTube
 
-Při přehrávání videa nezapomeňte zapnout zobrazování titulků (ikonka přehrávače vpravo dole).
+Při přehrávání videa nezapomeňte zapnout zobrazování titulků (ikonka <kbd>CC</kbd>).
 
 ### Úvodní video pro novou hru
 
