@@ -22,4 +22,4 @@ Následující chyby prosím nehlaste jako chyby překladu:
 * **Chybějící titulky pro rádio**
     * Rádio, které si můžete ve hře pusitit, sice má přeložené titulky, ale hra je nezobrazuje.
 * **Chybějící titulky v úvodním videu**
-    * Úvodní video ve hře bohužel žádné titulky nemá, ale podívat se na něj [můžete na YouTube](https://www.youtube.com/watch?v=G6r8yMo4TQQ) (pro zobrazení titulků je potřeba stisknout tlačítko CC).
+    * Viz https://github.com/prekladyher/fallout4-cestina/wiki/Titulky-k-hern%C3%ADm-vide%C3%ADm
