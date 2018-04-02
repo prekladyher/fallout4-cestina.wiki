@@ -18,7 +18,7 @@ Následující chyby prosím nehlaste jako chyby překladu:
 * **Nepřeložené perky při hraní s DLC**
     * Hrajete-li s DLC, budete mít některé perky nepřeložené.
 * **Chybné časování titulků**
-    * V úvodním questu *Když volá svoboda* se při rozhovoru se Sturgesem v jeden moment přestávají zobrazovat titulky.
+    * V úvodním questu *Když volá svoboda* se při rozhovoru se Sturgesem v jeden moment přestávají zobrazovat titulky. Pro zobrazení titulků je nutné ke Sturgesovi přijít blíže.
 * **Chybějící titulky pro rádio**
     * Rádio, které si můžete ve hře pusitit, sice má přeložené titulky, ale hra je nezobrazuje.
 * **Chybějící titulky v úvodním videu**
