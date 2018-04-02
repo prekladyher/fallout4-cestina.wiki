@@ -8,7 +8,7 @@ Při přehrávání videa nezapomeňte zapnout zobrazování titulků (ikonka <k
 
 * https://youtu.be/lA6xtpfsYQc
 
-### Závěrečná videa po dohrání hry (spoiler alert)
+### Závěrečná videa po dohrání hry
 
 * konec za mužskou postavu (za Institut) - https://youtu.be/hRhyeKXPYdQ
 * konec za mužskou postavu (zničení Institutu) - https://youtu.be/0AG3u_HVgSc
