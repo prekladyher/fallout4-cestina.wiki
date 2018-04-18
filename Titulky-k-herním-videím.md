@@ -8,6 +8,16 @@ Při přehrávání videa nezapomeňte zapnout zobrazování titulků (ikonka <k
 
 * https://youtu.be/lA6xtpfsYQc
 
+### Instruktážní videa S.P.E.C.I.A.L.
+
+* síla (strength) - *připravuje se*
+* vnímání (perception) - *připravuje se*
+* odolnost (endurance) - *připravuje se*
+* charisma (charisma) - *připravuje se*
+* inteligence (intelligence) - *připravuje se*
+* hbitost (agility) - https://youtu.be/kRSfTAyBIQM
+* štěstí (luck) - *připravuje se*
+
 ### Závěrečná videa po dohrání hry
 
 * konec za mužskou postavu (za Institut) - https://youtu.be/hRhyeKXPYdQ
