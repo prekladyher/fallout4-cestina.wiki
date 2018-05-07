@@ -12,4 +12,4 @@ Pokud dočasné připojení přes mobil chybu neopraví, tak vám nezbývá, ne�
 
 ## Řeši to Bethesda?
 
-Bethesda na [svém Twitteru](https://twitter.com/bethesdasupport) v pátek oznámila, že o chybě ví a řeší ji. Chybě se věnuje i [pár](https://bethesda.net/community/topic/150156/fallout-4-skyrim-se-crash-in-main-menu) [vláken](https://bethesda.net/community/topic/147688/eastern-europe-players-games-ctd) na Bethesda.net fóru. Tak snad se jim to podaří brzy vyřešit.
+Bethesda kdysi na [svém Twitteru](https://twitter.com/bethesdasupport) oznámila, že o chybě ví a řeší ji. Chybě se věnuje i [pár](https://bethesda.net/community/topic/150156/fallout-4-skyrim-se-crash-in-main-menu) [vláken](https://bethesda.net/community/topic/147688/eastern-europe-players-games-ctd) na Bethesda.net fóru. Bohužel se ale zdá, že tento dlouhodobý problém Bethesda vůbec neřeší :(.
