@@ -13,7 +13,7 @@ Při přehrávání videa nezapomeňte zapnout zobrazování titulků (ikonka <k
 * síla (strength) - *připravuje se*
 * vnímání (perception) - *připravuje se*
 * odolnost (endurance) - *připravuje se*
-* charisma (charisma) - *připravuje se*
+* charisma (charisma) - https://youtu.be/0cJSTm0qiGw
 * inteligence (intelligence) - *připravuje se*
 * hbitost (agility) - https://youtu.be/kRSfTAyBIQM
 * štěstí (luck) - *připravuje se*
