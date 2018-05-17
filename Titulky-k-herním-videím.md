@@ -10,13 +10,13 @@ Při přehrávání videa nezapomeňte zapnout zobrazování titulků (ikonka <k
 
 ### Instruktážní videa S.P.E.C.I.A.L.
 
-* síla (strength) - *připravuje se*
-* vnímání (perception) - *připravuje se*
-* odolnost (endurance) - *připravuje se*
+* síla (strength) - https://youtu.be/Vvj_wOgeBjE
+* vnímání (perception) - https://youtu.be/PpOW2X_I66Y
+* odolnost (endurance) - https://youtu.be/vqveOVzyYw4
 * charisma (charisma) - https://youtu.be/0cJSTm0qiGw
-* inteligence (intelligence) - *připravuje se*
+* inteligence (intelligence) - https://youtu.be/iu9anuJQNNk
 * hbitost (agility) - https://youtu.be/kRSfTAyBIQM
-* štěstí (luck) - *připravuje se*
+* štěstí (luck) - https://youtu.be/Wpl-kKMZyZI
 
 ### Závěrečná videa po dohrání hry
 
