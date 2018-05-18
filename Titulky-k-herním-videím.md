@@ -1,4 +1,4 @@
-Fallout obsahuje celkem 12 herních videí, ke kterým postupně připravujeme titulky. Otitulkovaná videa si můžete pustit na YouTube, nebo stáhnout přímo do hry (pouze PC).
+Fallout obsahuje celkem 12 herních videí, ke kterým jsme pro vás připravili titulky. Otitulkovaná videa si můžete pustit na YouTube, nebo stáhnout přímo do hry (pouze PC).
 
 ## Videa na YouTube
 
