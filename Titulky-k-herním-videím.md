@@ -27,8 +27,10 @@ Při přehrávání videa nezapomeňte zapnout zobrazování titulků (ikonka <k
 
 ## Videa ke stažení do hry (pouze PC)
 
-Pro PC je možné stáhnout videa s vypálenými titulky přímo do hry následujícím postupem (`{Fallout4}` symbolizuje cestu ke hře, obvykle `C:\Program Files (x86)\Steam\steamapps\common\Fallout 4`):
+Pro PC je možné stáhnout videa s vypálenými titulky přímo do hry následujícím postupem:
 
 * <a href="https://github.com/prekladyher/fallout4-cestina/releases/download/0.9.6/fallout4-videa-0.9.6.zip">stáhněte ZIP balíček s upravenými video soubory</a>
 * zazálohujte složku `{Fallout4}/Data/Video` přejmenováním na `{Fallout4}/Data/Video.bak`
 * rozbalte videa ze ZIP balíčeku na místo původních souborů do `{Fallout4}/Data/Video`
+
+`{Fallout4}` symbolizuje cestu ke hře, obvykle `C:\Program Files (x86)\Steam\steamapps\common\Fallout 4`.
