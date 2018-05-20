@@ -31,7 +31,7 @@ Pro PC je možné stáhnout videa s vypálenými titulky přímo do hry následu
 
 * stáhněte dva ZIP balíčky obsahující upravené video soubory 
 <a href="https://github.com/prekladyher/fallout4-cestina/releases/download/0.9.6/fallout4-videa1.zip">fallout4-videa1.zip<a> (1,7 GB) a
-<a href="https://github.com/prekladyher/fallout4-cestina/releases/download/0.9.6/fallout4-videa.zip">fallout4-videa2.zip<a> (1,9 GB)
+<a href="https://github.com/prekladyher/fallout4-cestina/releases/download/0.9.6/fallout4-videa2.zip">fallout4-videa2.zip<a> (1,9 GB)
 * zazálohujte složku `{Fallout4}/Data/Video` přejmenováním na `{Fallout4}/Data/Video.bak`
 * rozbalte videa ze ZIP balíčků na místo původních souborů do `{Fallout4}/Data/Video`
 
