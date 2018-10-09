@@ -14,6 +14,8 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 |---|---|---|
 | PC | [Armor and Weapons Keyword Community Resource (AWKCR)](https://www.nexusmods.com/fallout4/mods/28862) | [Čert](https://www.nexusmods.com/users/1422772) |
 | PC | [Armorsmith Extended](https://www.nexusmods.com/fallout4/mods/28883) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
+| PC | [CC Anti-Materiel Rifle](https://www.nexusmods.com/fallout4/mods/35216) | [RealiseWay](https://www.nexusmods.com/fallout4/users/19121599) |
+| PC | [CC Gauss Rifle Prototype](https://www.nexusmods.com/fallout4/mods/35217) | [RealiseWay](https://www.nexusmods.com/fallout4/users/19121599) |
 | PC | [Czech HUD Power Armor](https://www.nexusmods.com/fallout4/mods/28721) | [Stoupa](https://www.nexusmods.com/fallout4/users/2318479) |
 | PC | [DEF_UI](https://www.nexusmods.com/fallout4/mods/28857/) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [Everyone's Best Friend](https://www.nexusmods.com/fallout4/mods/29000) | [Martin005](https://www.nexusmods.com/fallout4/users/39322725) |
