@@ -20,6 +20,8 @@ Otevřete nalezenou modifikaci a nainstalujte volbou *Download*.
 
 Na PS4 jsou překlady DLC jako oddělené modifikace *Cestina pro NAZEV DLC* (viz přehled na [našem profilu](https://prekladyher.eu/preklady/fallout-4.79/)).
 
+**POZOR**, pro správné fungování češtiny na PS4 je nutné mít nainstalovanou češtinu pro všechna DLC, se kterými hrajete.
+
 ## Krok 3 - restart hry
 
 Po stažení modifikace a návratu do hlavní nabídky vás hra vyzve k restartu.
@@ -30,4 +32,4 @@ Po potvrzení hra přenačte datové soubory a texty ve hře byste měli mít č
 
 [[images/bnet-install-finish.jpg]]
 
-**Pozor**, u Xboxu nebude napoprvé čeština fungovat bez vymazání mezipaměti konzole. Toho dosáhnete vypnutím konzole a vytažením z elektřiny alespoň na 2 minuty.
+**POZOR**, u Xboxu nebude napoprvé čeština fungovat bez vymazání mezipaměti konzole. Toho dosáhnete vypnutím konzole a vytažením z elektřiny alespoň na 2 minuty.
