@@ -16,7 +16,7 @@ Následující chyby prosím nehlaste jako chyby překladu:
 * **Nepřeložené rozhraní energozbroje**
     * Popisky v rozhraní energozbroje (kompas, zdraví, energie, ...) jsou textury a nejdou přeložit.
 * **Nepřeložené perky při hraní s DLC**
-    * Hrajete-li s DLC, budete mít některé perky nepřeložené.
+    * Hrajete-li s DLC, budete mít některé perky nepřeložené, pokud nemáte češtinu i pro všechna DLC. Na PC a XB1 si ověřte aktualitu překladu, na PS4 doinstalujte chybějící modifikace s češtinou pro DLC.
 * **Chybné časování titulků**
     * V úvodním questu *Když volá svoboda* se při rozhovoru se Sturgesem v jeden moment přestávají zobrazovat titulky. Pro zobrazení titulků je nutné ke Sturgesovi přijít blíže.
 * **Chybějící titulky pro rádio**
