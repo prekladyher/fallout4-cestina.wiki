@@ -30,10 +30,4 @@ Lokalizace jednotlivých modifikací jsou dílem uvedených autorů a tým přek
 | PC | [True Storms - Wasteland Edition](https://www.nexusmods.com/fallout4/mods/29099) | [Hruzisak](https://www.nexusmods.com/fallout4/users/3595789) |
 | PC | [Unofficial Fallout 4 Patch (UFO4P)](https://www.nexusmods.com/fallout4/mods/28720) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
 | PC | [Valdacil's Item Sorting](https://www.nexusmods.com/fallout4/mods/29098) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
-| PC | [Visible Companion Affinity](https://www.nexusmods.com/fallout4/mods/29112) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) |
-
-U následujících modifikací máme nahlášenou jejich brzkou lokalizaci:
-
-| Platforma | Modifikace | Autor lokalizace |
-|---|---|---|
-| PC | Wearable Backpacks and Pouches | [Martin005](https://www.nexusmods.com/fallout4/users/39322725) |
+| PC | [Visible Companion Affinity](https://www.nexusmods.com/fallout4/mods/29112) | [Čert](https://www.nexusmods.com/fallout4/users/1422772) 
